@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the specific archived version if you use this software."
+title: "LeanLandslide: formalizing mechanical reasoning in landslide analysis (research reproducibility snapshot)"
+type: software
+authors:
+  - family-names: Ma
+    given-names: Zhengjing
+    orcid: "https://orcid.org/0000-0003-0044-945X"
+version: "0.1.0-research"
+date-released: 2026-12-24

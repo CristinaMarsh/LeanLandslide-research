@@ -1,0 +1,62 @@
+{
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "saved_previews": {
+    "Fig1": {
+      "saved_png": "5d88e6bcb465020a0a15077e7b59673caa7bce17eb76c6769f624bedf5e78c58",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        818
+      ]
+    },
+    "Fig2": {
+      "saved_png": "7638b6627103f023c64ae3af570ba55a5abae0b27807fd36a5e689e59c8127e4",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        415
+      ]
+    },
+    "Fig3": {
+      "saved_png": "d8f7f0e2b763e95b90380eda96cc546bac7fa3dc4398f8b58aaf4942b5a2b71c",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        617
+      ]
+    },
+    "Fig4": {
+      "saved_png": "98ccd7e4e8652695c46b7db687d6391551724f0794c4afd87fb3810aa57ec09b",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        705
+      ]
+    },
+    "Fig5": {
+      "saved_png": "81c23b3509cd3dc808ef406df9f709a354704c8787a15cdfe2ce1260fb66a360",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        743
+      ]
+    },
+    "Fig6": {
+      "saved_png": "020718440b52005397a395fa28417257aecf10c3bb2ba87230e2da9a604930e1",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        806
+      ]
+    },
+    "Workflow": {
+      "saved_png": "aa9d2548691e4c96ce402c91d51d442b6f7d33e0d7ca51cd9df57f0d97eeea63",
+      "changed_channels": 0,
+      "dimensions": [
+        2015,
+        466
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "Fig2": [
+    {
+      "path": "lean/LeanLandslide/AllocationStructure.lean",
+      "lines": [
+        8,
+        9
+      ],
+      "sha256": "75a8333a1efc8c2d3be4f91d92ab07e724889b02a6dd583103ffbf8a925f9a22",
+      "excerpt": "def usableReserve {ι : Type*} (s : Finset ι) (a C : ι → ℝ) : ℝ :=\n  ∑ i ∈ s, min (a i) (C i)"
+    },
+    {
+      "path": "lean/LeanLandslide/AllocationStructure.lean",
+      "lines": [
+        116,
+        118
+      ],
+      "sha256": "75a8333a1efc8c2d3be4f91d92ab07e724889b02a6dd583103ffbf8a925f9a22",
+      "excerpt": "def IndependentAdmissible {ι : Type*} (s : Finset ι)\n    (a C q : ι → ℝ) (d : ℝ) : Prop :=\n  (∀ i ∈ s, 0 ≤ q i ∧ (q i ≤ a i ∧ q i ≤ C i)) ∧ ∑ i ∈ s, q i = d"
+    },
+    {
+      "path": "lean/LeanLandslide/AllocationStructure.lean",
+      "lines": [
+        121,
+        126
+      ],
+      "sha256": "75a8333a1efc8c2d3be4f91d92ab07e724889b02a6dd583103ffbf8a925f9a22",
+      "excerpt": "theorem independentAllocation_iff {ι : Type*} (s : Finset ι) (a C : ι → ℝ)\n    {d : ℝ} (ha : ∀ i ∈ s, 0 ≤ a i) (hc : ∀ i ∈ s, 0 ≤ C i) (hd : 0 ≤ d) :\n    (∃ q, IndependentAdmissible s a C q d) ↔ d ≤ usableReserve s a C := by\n  simpa only [IndependentAdmissible, usableReserve, le_min_iff] using\n    (bounded_sum_eq_iff s (fun i => min (a i) (C i))\n      (fun i hi => le_min (ha i hi) (hc i hi)) hd)"
+    }
+  ],
+  "FigS2": [
+    {
+      "path": "lean/LeanLandslide/HydraulicInterface.lean",
+      "lines": [
+        19,
+        19
+      ],
+      "sha256": "3869a940bf95dc8d09e1adba46cbec06019f9d02434c4bed0b11cfb3751e3e7f",
+      "excerpt": "noncomputable def forwardCap (T t w : ℝ) : ℝ := Real.sqrt (T^2-w^2) - t"
+    },
+    {
+      "path": "lean/LeanLandslide/InterfaceBounds.lean",
+      "lines": [
+        30,
+        31
+      ],
+      "sha256": "ebd577a7f509abbbe75bfaea429945bafce12074989fa30b4d2e4555df9ae2a0",
+      "excerpt": "theorem remaining_shear_iff (T t z q : ℝ) (hinit : t^2 + z^2 ≤ T^2) (hq : 0 ≤ q) :\n    (t+q)^2 + z^2 ≤ T^2 ↔ q ≤ Real.sqrt (T^2-z^2) - t := by"
+    },
+    {
+      "path": "lean/LeanLandslide/ConditionalExclusion.lean",
+      "lines": [
+        102,
+        109
+      ],
+      "sha256": "0d73fbdd78000a94d9329413c22b2858bc132feb7c3833d347a1502dd12d5b47",
+      "excerpt": "theorem magnitude_false_rejection :\n    (13:ℝ)-Real.sqrt (0^2+5^2) = 8 ∧ forwardCap 13 0 5 = 12 ∧\n    (8:ℝ) < 10 ∧ (0+10:ℝ)^2+5^2 < 13^2 := by\n  have h : Real.sqrt ((13:ℝ)^2-5^2) = 12 := by\n    rw [show (13:ℝ)^2-5^2 = 12^2 by norm_num,Real.sqrt_sq (show (0:ℝ) ≤ 12 by norm_num)]\n  unfold forwardCap\n  rw [h,show (0:ℝ)^2+5^2 = 5^2 by norm_num,Real.sqrt_sq (show (0:ℝ) ≤ 5 by norm_num)]\n  norm_num"
+    }
+  ]
+}

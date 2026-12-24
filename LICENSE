@@ -1,0 +1,48 @@
+LeanLandslide Noncommercial Research License, version 1.0
+Copyright (c) 2026 LeanLandslide contributors, to the extent of their respective rights.
+
+1. Scope. This license applies to original copyrightable LeanLandslide
+   source code and documentation distributed under this license, to the
+   extent the licensors have authority to license them. Third-party
+   dependencies and materials remain under their respective licenses.
+
+2. Permission. Subject to the conditions below, the licensors grant
+   permission, without a license fee, to use, copy, modify, and redistribute
+   the licensed material for noncommercial research, education, personal
+   study, and other noncommercial public-interest purposes.
+
+3. Noncommercial condition. Use under this license must not be primarily
+   intended for commercial advantage or monetary compensation. Selling,
+   licensing for a fee, incorporating the licensed material into a
+   commercial product or service, and using it to deliver paid commercial
+   consulting or other commercial services are not permitted under this
+   license. This condition applies regardless of the user's organizational
+   status. Ordinary academic salaries, grants, and nonprofit research
+   funding do not, by themselves, make research commercial. No permission
+   for commercial use is granted by this license.
+
+4. Redistribution. Copies or modifications of licensed material must
+   preserve this license, copyright notices, and attribution notices, and
+   identify material changes. Permission to redistribute licensed material
+   does not permit relicensing that material for commercial use. Independent
+   third-party material retains its own licensing terms.
+
+5. Other rights. This license does not restrict rights provided by law
+   independently of copyright, including lawful use of facts, mathematical
+   ideas and principles. It grants no trademark or patent license. No
+   endorsement by the maintainers, contributors or institutions is implied.
+
+6. Earlier grants. This license does not revoke permissions previously
+   validly granted under MIT or another license for earlier distributed
+   material. See docs/LICENSING.md for the transition record.
+
+7. Termination. Permissions under this license terminate upon violation
+   of its conditions, subject to applicable law.
+
+8. Disclaimer. THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
+   THE LICENSORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM THE MATERIAL OR ITS USE. THE PROJECT IS NOT
+   VALIDATED FOR ENGINEERING DESIGN, OPERATIONAL HAZARD ASSESSMENT OR
+   SAFETY-CRITICAL DECISION-MAKING.

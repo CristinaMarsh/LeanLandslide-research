@@ -1,0 +1,204 @@
+import LeanLandslide
+
+#print axioms LeanLandslide.effectiveStress_antitone
+#print axioms LeanLandslide.effectiveStress_nonneg
+#print axioms LeanLandslide.shearCapacity_antitone
+#print axioms LeanLandslide.shearCapacity_nonneg
+#print axioms LeanLandslide.shearCapacity_difference
+#print axioms LeanLandslide.factorOfSafety_antitone
+#print axioms LeanLandslide.factorOfSafety_ge_one_iff
+#print axioms LeanLandslide.changingTotalStress_counterexample
+#print axioms LeanLandslide.zeroFriction_noWeakening
+
+#print axioms LeanLandslide.margin_nonneg_iff
+#print axioms LeanLandslide.margin_ge_zero_iff_factorOfSafety_ge_one
+#print axioms LeanLandslide.aggregateMargin_nonneg
+#print axioms LeanLandslide.aggregateMargin_counterexample
+#print axioms LeanLandslide.compensation_margin
+#print axioms LeanLandslide.aggregateMargin_mono
+#print axioms LeanLandslide.twoBlockTransfer_preserves_total
+
+#print axioms LeanLandslide.transferAdmissible_iff
+#print axioms LeanLandslide.transferFeasible_necessary
+#print axioms LeanLandslide.transferFeasible_iff
+#print axioms LeanLandslide.transferFeasible_mono
+#print axioms LeanLandslide.transferCapacity_counterexample
+#print axioms LeanLandslide.transferReserve_counterexample
+#print axioms LeanLandslide.transfer_tight_boundary
+#print axioms LeanLandslide.transfer_zero_boundary
+
+#print axioms LeanLandslide.transferFeasible_iff_margin
+#print axioms LeanLandslide.margin_zero_iff_unique
+#print axioms LeanLandslide.margin_pos_iff_two
+#print axioms LeanLandslide.margin_bottleneck
+#print axioms LeanLandslide.margin_sensitivity
+#print axioms LeanLandslide.transferWithDemand_iff
+#print axioms LeanLandslide.fixedResistance_demand_iff
+
+#print axioms LeanLandslide.star_split
+#print axioms LeanLandslide.starFeasible_iff
+#print axioms LeanLandslide.starWithDemand_iff
+#print axioms LeanLandslide.star_one_path_iff
+#print axioms LeanLandslide.star_connectivity_counterexample
+#print axioms LeanLandslide.bounded_sum_eq_iff
+
+#print axioms LeanLandslide.robust_witness
+#print axioms LeanLandslide.robustTransfer_iff
+#print axioms LeanLandslide.uniform_iff_adjustable
+#print axioms LeanLandslide.correlated_transfer_counterexample
+#print axioms LeanLandslide.demand_quantifiers_counterexample
+
+#print axioms LeanLandslide.porePressure_datum_shift
+#print axioms LeanLandslide.headMargin_affine
+#print axioms LeanLandslide.headMargin_antitone
+#print axioms LeanLandslide.headMargin_zero_slope
+#print axioms LeanLandslide.headMargin_withReserve_iff
+#print axioms LeanLandslide.headMargin_nonneg_iff
+#print axioms LeanLandslide.headStar_iff_threshold
+
+#print axioms LeanLandslide.poolingGap_eq
+#print axioms LeanLandslide.poolingGap_nonneg
+#print axioms LeanLandslide.path_capacity_gain
+#print axioms LeanLandslide.path_reserve_gain
+#print axioms LeanLandslide.star_capacity_increase_iff
+#print axioms LeanLandslide.headMargin_sum_change
+#print axioms LeanLandslide.headMargin_sum_equal_of_uniform_sensitivity
+#print axioms LeanLandslide.groundwater_permutation_counterexample
+
+#print axioms LeanLandslide.poolingGap_eq_zero_iff
+#print axioms LeanLandslide.independentAllocation_iff
+#print axioms LeanLandslide.path_capacity_loss
+#print axioms LeanLandslide.path_joint_change
+#print axioms LeanLandslide.path_joint_gain_not_additive
+#print axioms LeanLandslide.headSensitivity_heterogeneous_counterexample
+#print axioms LeanLandslide.groundwater_permutation_pressure_domain
+
+#print axioms LeanLandslide.min_eq_half_sub_abs
+#print axioms LeanLandslide.usableReserve_eq_L1
+#print axioms LeanLandslide.poolingGap_eq_L1
+#print axioms LeanLandslide.usableReserve_equalTotal
+#print axioms LeanLandslide.poolingGap_equalTotal
+#print axioms LeanLandslide.independentAllocation_equalTotal_iff
+#print axioms LeanLandslide.twoPath_usable
+#print axioms LeanLandslide.twoPath_feasible_iff
+#print axioms LeanLandslide.twoPath_feasible_linear
+
+#print axioms LeanLandslide.aggregateMargin_split
+#print axioms LeanLandslide.aggregate_pass_iff
+#print axioms LeanLandslide.aggregate_concealment_iff
+#print axioms LeanLandslide.concealment_partition
+#print axioms LeanLandslide.concealment_width
+#print axioms LeanLandslide.aggregate_exact_for_all_iff
+
+#print axioms LeanLandslide.interface_force_eq
+#print axioms LeanLandslide.interface_force_head_loss
+#print axioms LeanLandslide.remaining_shear_iff
+#print axioms LeanLandslide.transverse_counterexample
+#print axioms LeanLandslide.support_excluded
+#print axioms LeanLandslide.yaw_split_iff
+#print axioms LeanLandslide.caseA_yaw_iff
+#print axioms LeanLandslide.symmetric_yaw_counterexample
+#print axioms LeanLandslide.caseA_cap_threshold
+#print axioms LeanLandslide.caseB_excluded
+
+#print axioms LeanLandslide.patchRadius_change
+#print axioms LeanLandslide.patchRadius_falls_iff
+#print axioms LeanLandslide.rising_head_larger_radius
+#print axioms LeanLandslide.forwardCap_nonneg
+#print axioms LeanLandslide.target_budget_iff
+#print axioms LeanLandslide.forwardCap_loss
+#print axioms LeanLandslide.diskAllocation_iff
+#print axioms LeanLandslide.clipping_counterexample
+#print axioms LeanLandslide.transverse_head_example
+#print axioms LeanLandslide.linear_loss_false_positive
+#print axioms LeanLandslide.caseA_yaw_hydraulic_iff
+#print axioms LeanLandslide.hydraulic_endpoints_iff
+#print axioms LeanLandslide.two_path_head_threshold
+
+#print axioms LeanLandslide.compensated_cap
+#print axioms LeanLandslide.two_path_reaction_threshold
+#print axioms LeanLandslide.forwardCap_loss_eq_iff
+#print axioms LeanLandslide.boundary_forwardCap
+#print axioms LeanLandslide.boundary_forwardCap_zero_iff
+#print axioms LeanLandslide.projected_loss
+#print axioms LeanLandslide.usableReserve_rebase
+#print axioms LeanLandslide.reference_aggregate
+#print axioms LeanLandslide.reference_allocation_iff
+#print axioms LeanLandslide.reference_disk_concealment_iff
+#print axioms LeanLandslide.inconsistent_reference_example
+#print axioms LeanLandslide.caseA_yaw_shorter
+#print axioms LeanLandslide.caseA_yaw_longer
+#print axioms LeanLandslide.linear_shortcut_gap
+#print axioms LeanLandslide.moderate_preload_gap
+
+#print axioms LeanLandslide.affine_receiver_iff
+#print axioms LeanLandslide.affine_reference_iff
+#print axioms LeanLandslide.affine_uncorrected_errors
+#print axioms LeanLandslide.component_le_radius_bound
+#print axioms LeanLandslide.uncertain_disk_exclusion
+#print axioms LeanLandslide.relaxed_disk_sharp
+#print axioms LeanLandslide.coupled_total_only
+#print axioms LeanLandslide.magnitude_false_rejection
+#print axioms LeanLandslide.projection_deficit
+#print axioms LeanLandslide.finite_gap_identity
+
+#print axioms LeanLandslide.FlankPermutation.pressure_pair
+#print axioms LeanLandslide.FlankPermutation.mean_pair
+#print axioms LeanLandslide.FlankPermutation.domain_iff
+#print axioms LeanLandslide.FlankPermutation.cap_eq
+#print axioms LeanLandslide.FlankPermutation.four_caps
+#print axioms LeanLandslide.FlankPermutation.margins
+#print axioms LeanLandslide.FlankPermutation.caseA_iff
+#print axioms LeanLandslide.FlankPermutation.caseB_iff
+#print axioms LeanLandslide.FlankPermutation.reversal_iff
+#print axioms LeanLandslide.FlankPermutation.no_reverse_order
+#print axioms LeanLandslide.FlankPermutation.midpoint_ratio
+#print axioms LeanLandslide.FlankPermutation.example_caps
+#print axioms LeanLandslide.FlankPermutation.example_reversal
+#print axioms LeanLandslide.FlankPermutation.stress_counterexamples
+#print axioms LeanLandslide.FlankPermutation.interpolation_counterexample
+#print axioms LeanLandslide.FlankPermutation.edge_not_closed
+#print axioms LeanLandslide.FlankPermutation.uniform_friction
+#print axioms LeanLandslide.FlankPermutation.exchanged_friction
+#print axioms LeanLandslide.FlankPermutation.yaw_example
+#print axioms LeanLandslide.FlankPermutation.match_A_iff
+#print axioms LeanLandslide.FlankPermutation.matched_contrast
+
+-- Head exchange and transverse loading
+#print axioms LeanLandslide.FlankPermutation.frozen_caseB_iff
+#print axioms LeanLandslide.FlankPermutation.threshold_reduction
+#print axioms LeanLandslide.FlankPermutation.coupled_threshold_order
+#print axioms LeanLandslide.FlankPermutation.update_window_iff
+#print axioms LeanLandslide.FlankPermutation.update_window_exists_iff
+#print axioms LeanLandslide.FlankPermutation.update_window_example
+#print axioms LeanLandslide.FlankPermutation.equal_cap_reversal_iff
+#print axioms LeanLandslide.FlankPermutation.same_caps_reversal
+#print axioms LeanLandslide.FlankPermutation.swap_preserves_iff
+#print axioms LeanLandslide.FlankPermutation.original_B_swap_preserves
+#print axioms LeanLandslide.FlankPermutation.equal_demands_adverse_update
+#print axioms LeanLandslide.FlankPermutation.lower_stress_adverse_update
+#print axioms LeanLandslide.FlankPermutation.updated_A_iff
+#print axioms LeanLandslide.FlankPermutation.opposite_threshold_shifts
+#print axioms LeanLandslide.FlankPermutation.order_counterexample
+#print axioms LeanLandslide.FlankPermutation.equal_friction_thresholds
+#print axioms LeanLandslide.FlankPermutation.gravity_only_incompatible
+#print axioms LeanLandslide.FlankPermutation.loaded_eq
+#print axioms LeanLandslide.FlankPermutation.base_compression_iff
+#print axioms LeanLandslide.FlankPermutation.transverse_domains
+#print axioms LeanLandslide.FlankPermutation.unloading_deficit
+#print axioms LeanLandslide.FlankPermutation.transverse_budget_sum
+#print axioms LeanLandslide.FlankPermutation.unloading_quadratic_iff
+#print axioms LeanLandslide.FlankPermutation.criticalW_equation
+#print axioms LeanLandslide.FlankPermutation.transverse_unloading_iff
+#print axioms LeanLandslide.FlankPermutation.transverse_B_excluded
+#print axioms LeanLandslide.FlankPermutation.transverse_boundary
+#print axioms LeanLandslide.FlankPermutation.rounding_counterexample
+#print axioms LeanLandslide.FlankPermutation.disk_only_false_positive
+#print axioms LeanLandslide.FlankPermutation.opposite_critical_equation
+#print axioms LeanLandslide.FlankPermutation.opposite_unloading_iff
+#print axioms LeanLandslide.FlankPermutation.opposite_boundary
+#print axioms LeanLandslide.FlankPermutation.two_flank_B_exclusion
+#print axioms LeanLandslide.FlankPermutation.two_flank_B_no_split
+#print axioms LeanLandslide.FlankPermutation.residualB_bound
+#print axioms LeanLandslide.FlankPermutation.residualB_attained
+#print axioms LeanLandslide.yaw_split_reuses
